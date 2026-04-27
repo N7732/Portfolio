@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .animation-delay-2000 {
+    animation-delay: 2s;
+  }
+  .animation-delay-4000 {
+    animation-delay: 4s;
+  }
+  
+  .animate-slow-pulse-zoom {
+    animation: slowPulseZoom 20s ease-in-out infinite;
+  }
+}
+
+@keyframes slowPulseZoom {
+  0% { transform: scale(1.0); }
+  50% { transform: scale(1.25); }
+  100% { transform: scale(1.0); }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #22c55e;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #16a34a;
+}
