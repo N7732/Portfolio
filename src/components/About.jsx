@@ -32,7 +32,7 @@ const About = () => {
           <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4 tracking-tight">About Me</h2>
           <div className="w-20 h-1 bg-primary-500 rounded-full mx-auto mb-8"></div>
           <p className="text-lg text-gray-600 leading-relaxed">
-            I am currently in my second year pursuing a degree in Information Technology at the <span className="font-semibold text-gray-800">University of Rwanda</span>. My academic journey is fueled by an deep-seated curiosity about how systems work and how they can be improved.
+            I am currently in my third year pursuing a degree in Information Technology at the <span className="font-semibold text-gray-800">University of Rwanda</span>. My academic journey is fueled by a deep-seated curiosity about how systems work and how they can be improved.
           </p>
         </div>
 

@@ -1,5 +1,6 @@
 import React from 'react';
-import { Download, Github, Mail } from 'lucide-react';
+import { Download, Github, Mail, Linkedin } from 'lucide-react';
+import cvFile from '../Nshimyumuremyi Olivier Curriculum Vitae.pdf';
 
 const Hero = () => {
   return (
@@ -29,15 +30,18 @@ const Hero = () => {
             <span className="font-medium text-black">IT Student</span> | <span className="font-medium text-black">Software Developer</span> | <span className="font-medium text-black">Cybersecurity Enthusiast</span>
           </h2>
           <p className="text-black max-w-lg mx-auto md:mx-0 mb-10 leading-relaxed font-medium">
-            I am a passionate second-year Information Technology student at the University of Rwanda, dedicated to building clean, efficient, and secure software solutions.
+            I am a passionate third-year Information Technology student at the University of Rwanda, dedicated to building clean, efficient, and secure software solutions.
           </p>
 
           <div className="flex flex-wrap justify-center md:justify-start gap-4">
-            <a href="/Olivier_CV.pdf" download="Olivier_CV.pdf" className="flex items-center gap-2 bg-primary-600 hover:bg-primary-700 text-white px-6 py-3 rounded-full font-medium transition-transform transform hover:-translate-y-1 shadow-lg shadow-primary-600/30">
+            <a href={cvFile} download="Nshimyumuremyi Olivier Curriculum Vitae.pdf" className="flex items-center gap-2 bg-primary-600 hover:bg-primary-700 text-white px-6 py-3 rounded-full font-medium transition-transform transform hover:-translate-y-1 shadow-lg shadow-primary-600/30">
               <Download size={20} /> Download CV
             </a>
             <a href="https://github.com/N7732" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 bg-gray-900 hover:bg-black text-white px-6 py-3 rounded-full font-medium transition-transform transform hover:-translate-y-1 shadow-lg shadow-gray-900/30">
               <Github size={20} /> Visit GitHub
+            </a>
+            <a href="https://linkedin.com/in/nshimyumuremyi-olivier-8909593a9/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 bg-[#0077b5] hover:bg-[#005582] text-white px-6 py-3 rounded-full font-medium transition-transform transform hover:-translate-y-1 shadow-lg shadow-blue-900/30">
+              <Linkedin size={20} /> LinkedIn
             </a>
             <a href="#contact" className="flex items-center gap-2 border-2 border-primary-600 text-primary-600 hover:bg-primary-50 px-6 py-3 rounded-full font-medium transition-transform transform hover:-translate-y-1">
               <Mail size={20} /> Contact Me

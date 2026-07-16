@@ -7,9 +7,9 @@ const Projects = () => {
   const pendingProjects = [
     {
       title: "Lumaronexius Project",
-      description: "A comprehensive digital solution emphasizing performance, secure data handling, and an intuitive user interface.",
+      description: "A comprehensive digital solution emphasizing performance, secure data handling, and an intuitive user interface. (Hosted)",
       tech: ["React"],
-      progress: 75
+      progress: 99
     },
     {
       title: "Attendapp",
@@ -19,14 +19,26 @@ const Projects = () => {
     },
     {
       title: "Elearning Platform",
-      description: "A platform that will support students to learn well and get resources and courses effectively.",
-      tech: ["Python", "React"],
-      progress: 35
+      description: "A platform that will support students to learn well and get resources and courses effectively. Owned by Truster labs company ltd.",
+      tech: ["Django", "Python", "React"],
+      progress: 90
     },
     {
       title: "Sokhub Project",
       description: "An upcoming project currently in the planning and development phase.",
       tech: ["Django"],
+      progress: 90
+    },
+    {
+      title: "The School Management of Creshe arche des angle de bugesera",
+      description: "A website and system to help students and parents manage children and record everything related to the child.",
+      tech: ["React", "Nodejs"],
+      progress: 95
+    },
+    {
+      title: "Richtech Printing House",
+      description: "A web-based platform that helps advertise company activities and allows customers to book printing services.",
+      tech: ["React"],
       progress: 90
     }
   ];

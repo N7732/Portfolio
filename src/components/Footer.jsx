@@ -30,7 +30,7 @@ const Footer = () => {
               <Github size={24} />
             </a>
             <a 
-              href="#" 
+              href="https://linkedin.com/in/nshimyumuremyi-olivier-8909593a9/" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="w-12 h-12 rounded-full bg-gray-800 flex items-center justify-center hover:bg-blue-600 transition-colors transform hover:-translate-y-1 duration-300"
